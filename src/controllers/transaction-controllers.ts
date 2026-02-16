@@ -7,6 +7,7 @@ import { TransactionValidator } from "@/validator";
 
 export class TransactionController {
   static readonly create: RequestHandler = async (req, res, _next) => {
+
     try {
       const { walletId, accountId } = req.params as Record<string, string>;
 
